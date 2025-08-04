@@ -1,4 +1,4 @@
-| Commands           | Support   |   asd
+| Commands           | Support   |
 |--------------------|-----------|
 | **Attribute**      |  🟧      |
 
