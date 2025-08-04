@@ -1,4 +1,4 @@
-| Commands              | Support   |
+| Features              | Support   |
 |-----------------------|-----------|
 | **Attribute**         |  🟧      |
 | **Player Managemnet** |  🟧      |
