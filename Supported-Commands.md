@@ -14,10 +14,10 @@
 ❌ **Not going to add**
 
 
-| **Attribute**      | **Player Management** | **TP Utilities** |
+| **Attribute**      | **Player Management** | **TP Utilities**       |
 |--------------------|-----------------------|------------------------|
-| /size              | /heal                 | /tphere
-| /health            | /speed                | /tp
-| /speed             | /god                  |
-|                    |                       |
+| /size              | /heal                 | /tphere                |
+| /health            | /speed                | /tp                    |
+| /speed             | /god                  |                        |
+|                    |                       |                        |
 
