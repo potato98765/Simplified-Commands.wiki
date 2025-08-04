@@ -14,7 +14,8 @@
 
 | **Attribute**      | **Attribute2**     |
 |--------------------|--------------------|
-| /size              | /size2             |
-| /health            | /health2           |
-| /speed             | /speed2            |
+| /size              | /heal              |
+| /health            | /speed             |
+| /speed             | /god               |
+|                    | /                  |
 
