@@ -1,6 +1,8 @@
-| Commands           | Support   |
-|--------------------|-----------|
-| **Attribute**      |  🟧      |
+| Commands              | Support   |
+|-----------------------|-----------|
+| **Attribute**         |  🟧      |
+| **Player Managemnet** |  🟧      |
+| **TP Utilities**      |  🟧      |
 
 
 ✅ **Full Support**
@@ -12,10 +14,10 @@
 ❌ **Not going to add**
 
 
-| **Attribute**      | **Player Management** | **Teleport Utilities** |
+| **Attribute**      | **Player Management** | **TP Utilities** |
 |--------------------|-----------------------|------------------------|
-| /size              | /heal                 |
-| /health            | /speed                |
+| /size              | /heal                 | /tphere
+| /health            | /speed                | /tp
 | /speed             | /god                  |
 |                    |                       |
 
