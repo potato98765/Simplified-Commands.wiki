@@ -12,10 +12,10 @@
 ❌ **Not going to add**
 
 
-| **Attribute**      | **Useful Vanilla Features**|
-|--------------------|--------------------|
-| /size              | /heal              |
-| /health            | /speed             |
-| /speed             | /god               |
-|                    | /                  |
+| **Attribute**      | **Player Management** | **Teleport Utilities** |
+|--------------------|-----------------------|------------------------|
+| /size              | /heal                 |
+| /health            | /speed                |
+| /speed             | /god                  |
+|                    |                       |
 
