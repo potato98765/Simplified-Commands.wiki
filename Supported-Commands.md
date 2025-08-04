@@ -12,9 +12,9 @@
 ❌ **Not going to add**
 
 
-| **Attribute**      |                      | **Attribute**      |
+| **Attribute**      |                      | **Attribute2**     |
 |--------------------|                      |--------------------|
-| /size              |                      | /size              |
-| /health            |                      | /health            |
-| /speed             |                      | /speed             |
+| /size              |                      | /size2             |
+| /health            |                      | /health2           |
+| /speed             |                      | /speed2            |
 
