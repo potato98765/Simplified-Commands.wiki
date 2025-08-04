@@ -12,7 +12,7 @@
 ❌ **Not going to add**
 
 
-| **Attribute**      | **Useful Vanilla Features**     |
+| **Attribute**      | **Useful Vanilla Features**|
 |--------------------|--------------------|
 | /size              | /heal              |
 | /health            | /speed             |
